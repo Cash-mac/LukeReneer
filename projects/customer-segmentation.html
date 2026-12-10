@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111310">
+  <meta name="description" content="An exploratory framework for finding customer groups that are understandable, stable, and useful beyond a clustering plot.">
+  <title>Customer segmentation · Cash-mac</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a class="brand" href="../index.html" aria-label="Cash-mac, home"><span class="brand-symbol" aria-hidden="true">[_]</span><span class="brand-name">cash-mac<span>.</span></span></a>
+    <button class="mobile-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-navigation"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.5"/></svg> Menu</button>
+    <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
+      <a class="nav-link" href="../index.html">Home</a>
+      <details class="projects-menu">
+        <summary aria-current="true">Projects <svg class="chevron" width="10" height="10" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.3"/></svg></summary>
+        <div class="project-dropdown">
+          <p class="dropdown-label">EXPLORE THE WORK</p>
+          <a class="dropdown-link" href="../projects/demand-forecasting.html"><span class="dropdown-number">01</span><span><strong>Demand forecasting</strong><small>Time series · Prediction</small></span></a>
+          <a class="dropdown-link" href="../projects/customer-segmentation.html"><span class="dropdown-number">02</span><span><strong>Customer segmentation</strong><small>Clustering · Exploration</small></span></a>
+          <a class="dropdown-link" href="../projects/sentiment-analysis.html"><span class="dropdown-number">03</span><span><strong>Sentiment analysis</strong><small>NLP · Text classification</small></span></a>
+          <a class="dropdown-footer" href="../index.html#projects">All projects <span aria-hidden="true">↗</span></a>
+        </div>
+      </details>
+      <a class="nav-link" href="../about.html">About</a>
+    </nav>
+    <a class="header-contact" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main" class="container">
+  <section class="inner-hero" aria-labelledby="case-title"><div class="breadcrumb"><a href="../index.html">Home</a><span aria-hidden="true">/</span><a href="../index.html#projects">Projects</a><span aria-hidden="true">/</span><span>Customer segmentation</span></div><p class="eyebrow">02 / FINDING THE HIDDEN PATTERNS</p><h1 id="case-title">Different behaviors.<br><span class="accent">Clearer understanding.</span></h1><p class="lead">An exploratory framework for finding customer groups that are understandable, stable, and useful beyond a clustering plot.</p><dl class="case-meta"><div><dt>Discipline</dt><dd>unsupervised learning</dd></div><div><dt>Tools</dt><dd>Python · Clustering · Visualization</dd></div><div><dt>Project type</dt><dd>Illustrative case study</dd></div></dl></section>
+  <figure class="case-visual" style="margin:0"><img src="../assets/segmentation.svg" alt="Illustrative two-dimensional projection of three synthetic behavioral groups." width="600" height="300"><figcaption class="case-caption">Illustrative two-dimensional projection of three synthetic behavioral groups.</figcaption></figure>
+  <div class="article-layout"><aside class="article-aside" aria-label="On this page"><p class="section-label">IN THIS EXPLORATION</p><a href="#question">The question</a><a href="#approach">The approach</a><a href="#evaluation">How to evaluate</a><a href="#takeaway">The takeaway</a></aside><article class="article-content"><section class="article-section" id="question"><h2>The question</h2><p>Can patterns in customer behavior reveal groups worth understanding differently?</p><p>A single average can hide very different customer experiences. This illustrative project considers how behavioral data can uncover those differences while keeping the resulting groups interpretable.</p></section><section class="article-section" id="approach"><h2>The approach</h2><ol><li>Choose a clear observation window and define behavioral features such as frequency, recency, and typical purchase size.</li><li>Inspect skew and outliers, then transform and scale features so no single measurement dominates.</li><li>Compare clustering approaches and cluster counts, checking stability across samples as well as separation.</li><li>Describe groups in plain language using their original features and test whether those descriptions remain useful over time.</li></ol></section><section class="article-section" id="evaluation"><h2>How to evaluate</h2><p>Assess cluster stability across resampled data, compare silhouette scores, and inspect cluster sizes. Quantitative checks should be paired with readable customer profiles; attractive clusters alone do not establish practical value.</p></section><section class="article-section" id="takeaway"><h2>The takeaway</h2><p>The most useful segments are the ones that help someone ask a better question or design a more relevant experience.</p><div class="callout"><p><strong>A starting point for a real story.</strong> This is an illustrative project outline with synthetic graphics. It describes a possible workflow; no dataset, trained model, or measured results are claimed.</p></div></section></article></div>
+  <a class="case-next" href="sentiment-analysis.html"><div><small>NEXT EXPLORATION</small><strong>Sentiment analysis</strong></div><span aria-hidden="true">↗</span></a>
+</main>
+<footer class="contact container" id="contact">
+  <div class="contact-main">
+    <div><p class="section-label"><span>03 /</span> LET'S CONNECT</p><h2>Good questions lead to<br><span class="accent">great conversations.</span></h2></div>
+    <div class="social-links">
+      <a class="social-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM7.93 18.75H4.98V9.2h2.95v9.55ZM6.45 7.9a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42Zm12.3 10.85H15.8v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.79 1.21-1.79 2.46v4.73H9.51V9.2h2.83v1.3h.04c.39-.75 1.35-1.54 2.79-1.54 2.99 0 3.54 1.97 3.54 4.53v5.26Z"/></svg> LinkedIn <span aria-hidden="true">↗</span></a>
+      <a class="social-link" href="https://github.com/Cash-mac" target="_blank" rel="noopener noreferrer" aria-label="Cash-mac on GitHub (opens in a new tab)"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.5-1.3-1.25-1.64-1.25-1.64-1.03-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.49-.28-5.1-1.24-5.1-5.54 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.16 3.07-1.16.62 1.54.23 2.68.12 2.96.72.79 1.15 1.8 1.15 3.03 0 4.31-2.61 5.26-5.11 5.54.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg> GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>© <span data-year>2026</span> Cash-mac. Made with curiosity.</p><p class="footer-credit">Less noise. More signal.</p><a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+</footer>
+</body>
+</html>
+
